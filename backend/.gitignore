@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.pytest_cache/
+data/feedback.jsonl
+data/imported.json

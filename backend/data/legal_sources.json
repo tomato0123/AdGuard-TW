@@ -1,0 +1,143 @@
+{
+  "_note": "要從全國法規資料庫官方開放資料同步的法條清單。pcode 是官方法規代碼，name 必須與官方資料的法規名稱完全相同，不相同時同步程式會中止（避免抓錯法規）。articles 是要保存原文的條號。annexes 的 file_id 必須出現在該法規官方資料的附件清單中。",
+  "datasets": {
+    "law": "https://law.moj.gov.tw/api/Ch/Law/JSON",
+    "order": "https://law.moj.gov.tw/api/Ch/Order/JSON"
+  },
+  "laws": [
+    {
+      "pcode": "L0040001",
+      "kind": "law",
+      "name": "食品安全衛生管理法",
+      "articles": [
+        "28",
+        "45"
+      ]
+    },
+    {
+      "pcode": "L0040012",
+      "kind": "law",
+      "name": "健康食品管理法",
+      "articles": [
+        "6",
+        "14",
+        "21",
+        "24"
+      ]
+    },
+    {
+      "pcode": "L0030013",
+      "kind": "law",
+      "name": "化粧品衛生安全管理法",
+      "articles": [
+        "10",
+        "20"
+      ]
+    },
+    {
+      "pcode": "L0030001",
+      "kind": "law",
+      "name": "藥事法",
+      "articles": [
+        "24",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "91",
+        "92"
+      ]
+    },
+    {
+      "pcode": "L0030106",
+      "kind": "law",
+      "name": "醫療器材管理法",
+      "articles": [
+        "6",
+        "40",
+        "41",
+        "45",
+        "46",
+        "65"
+      ]
+    },
+    {
+      "pcode": "J0150002",
+      "kind": "law",
+      "name": "公平交易法",
+      "articles": [
+        "21",
+        "42"
+      ]
+    },
+    {
+      "pcode": "J0170001",
+      "kind": "law",
+      "name": "消費者保護法",
+      "articles": [
+        "22"
+      ]
+    },
+    {
+      "pcode": "L0040140",
+      "kind": "order",
+      "name": "食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "annexes": [
+        {
+          "label": "附件一",
+          "file_id": "0000250007",
+          "mode": "chinese"
+        },
+        {
+          "label": "附件二",
+          "file_id": "0000368191",
+          "mode": "nutrient"
+        }
+      ]
+    },
+    {
+      "pcode": "L0030099",
+      "kind": "order",
+      "name": "化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "annexes": [
+        {
+          "label": "附件一",
+          "file_id": "0000249590",
+          "mode": "numbered"
+        },
+        {
+          "label": "附件二",
+          "file_id": "0000249591",
+          "mode": "numbered"
+        },
+        {
+          "label": "附件三",
+          "file_id": "0000249592",
+          "mode": "numbered"
+        },
+        {
+          "label": "附件四",
+          "file_id": "0000249593",
+          "mode": "numbered"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>廣告照妖鏡設定</title>
+<style>
+  :root { --fg:#202124; --muted:#5f6368; --line:#dadce0; --bg:#fff; --blue:#1a73e8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --muted:#9aa0a6; --line:#3c4043; --bg:#202124; --blue:#8ab4f8; } }
+  body { font-family: "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif; background: var(--bg); color: var(--fg); max-width: 560px; margin: 40px auto; padding: 0 16px; line-height: 1.7; }
+  h1 { font-size: 22px; }
+  label { display:block; margin: 18px 0 4px; font-weight: 600; }
+  input[type=text] { width: 100%; padding: 8px 10px; border:1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); font-size: 15px; }
+  .row { display:flex; gap:10px; align-items:center; margin-top: 14px; }
+  .row label { margin:0; font-weight: 400; }
+  small { color: var(--muted); }
+  button { margin-top: 22px; background: var(--blue); color:#fff; border:none; border-radius: 8px; padding: 8px 18px; font-size: 15px; cursor:pointer; }
+  #status { margin-left: 10px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <h1>🔍 廣告照妖鏡設定</h1>
+  <div class="row"><input id="enabled" type="checkbox"><label for="enabled"><b>啟用外掛</b>（關閉後完全不分析、不顯示，也不送出任何資料）</label></div>
+  <div class="row"><input id="aiEnabled" type="checkbox"><label for="aiEnabled"><b>使用 AI 判斷</b>（關閉後只用規則比對，不呼叫 AI、不讀圖片文字）</label></div>
+  <label for="apiBase">分析服務位址</label>
+  <input id="apiBase" type="text" placeholder="http://127.0.0.1:8000">
+  <small>本機開發時保持預設即可；部署到雲端後改成正式網址。</small>
+  <div class="row"><input id="autoRun" type="checkbox"><label for="autoRun">在購物網站商品頁自動檢查</label></div>
+  <div class="row"><input id="largeText" type="checkbox"><label for="largeText">大字模式（適合長輩）</label></div>
+  <p><small>隱私說明：外掛只在你瀏覽的頁面讀取商品文案與商品圖片，送到你設定的分析服務；開啟 AI 判斷時，後端可能再把部分文案與圖片送給 AI 服務（例如 Gemini、Claude）。不讀取帳號、不記錄瀏覽紀錄、不傳送網址。其他網站可點工具列圖示手動檢查，或選取文字後按右鍵檢查。</small></p>
+  <button id="save">儲存</button><span id="status" role="status"></span>
+  <script src="options.js"></script>
+</body>
+</html>

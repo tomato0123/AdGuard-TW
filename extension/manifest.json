@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "廣告照妖鏡｜電商違規廣告偵測",
+  "short_name": "廣告照妖鏡",
+  "version": "0.1.0",
+  "description": "瀏覽保健食品、化粧品商品頁時，即時標示疑似違規的廣告詞句，附白話說明、法條依據與賣家處分紀錄。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "廣告照妖鏡",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "contextMenus",
+    "downloads"
+  ],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://shopee.tw/*",
+        "*://*.momoshop.com.tw/*",
+        "*://24h.pchome.com.tw/*",
+        "*://tw.buy.yahoo.com/*",
+        "*://tw.bid.yahoo.com/*",
+        "*://*.books.com.tw/*",
+        "*://*.ruten.com.tw/*",
+        "*://*.etmall.com.tw/*",
+        "*://*.rakuten.com.tw/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

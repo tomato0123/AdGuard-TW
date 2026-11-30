@@ -1,0 +1,269 @@
+{
+  "_note": "正反兩面測試資料。category 是商品類別（預設 food）；label: red / yellow = 應被標示；ok = 不應被標示。法規組請持續擴充，每次改規則後執行 python scripts/evaluate.py。 label 也可以是 info（需核對，例如健康食品宣稱可能在核准範圍內的功效）。",
+  "items": [
+    {
+      "text": "每天一包，幫助降血糖",
+      "label": "red"
+    },
+    {
+      "text": "穩定血糖不再飆高",
+      "label": "red"
+    },
+    {
+      "text": "有效降低膽固醇",
+      "label": "red"
+    },
+    {
+      "text": "預防糖尿病的好幫手",
+      "label": "red"
+    },
+    {
+      "text": "改善失眠，一覺到天亮",
+      "label": "red"
+    },
+    {
+      "text": "抗癌聖品",
+      "label": "red"
+    },
+    {
+      "text": "吃了可以停藥",
+      "label": "red"
+    },
+    {
+      "text": "三週甩肉5公斤",
+      "label": "yellow"
+    },
+    {
+      "text": "一個月瘦了 8 kg",
+      "label": "yellow"
+    },
+    {
+      "text": "躺著瘦不節食",
+      "label": "yellow"
+    },
+    {
+      "text": "燃脂速效配方",
+      "label": "yellow"
+    },
+    {
+      "text": "增強抵抗力",
+      "label": "yellow"
+    },
+    {
+      "text": "提升免疫力，換季必備",
+      "label": "yellow"
+    },
+    {
+      "text": "天然排毒配方",
+      "label": "yellow"
+    },
+    {
+      "text": "清宿便好輕鬆",
+      "label": "yellow"
+    },
+    {
+      "text": "改善體質從今天開始",
+      "label": "yellow"
+    },
+    {
+      "text": "衛署食字第000000號",
+      "label": "yellow"
+    },
+    {
+      "text": "通過衛福部認證",
+      "label": "yellow"
+    },
+    {
+      "text": "補腦增強記憶力",
+      "label": "yellow"
+    },
+    {
+      "text": "護肝必備，熬夜族救星",
+      "label": "yellow"
+    },
+    {
+      "text": "孩子轉骨長高",
+      "label": "yellow"
+    },
+    {
+      "text": "喝出凍齡美肌",
+      "label": "yellow"
+    },
+    {
+      "text": "100%有效無效退費",
+      "label": "yellow"
+    },
+    {
+      "text": "精華液擦了可以消除痘痘、消炎",
+      "label": "red",
+      "category": "cosmetic"
+    },
+    {
+      "text": "防止掉髮、生髮",
+      "label": "red",
+      "category": "cosmetic"
+    },
+    {
+      "text": "調整體質，健康維持",
+      "label": "ok"
+    },
+    {
+      "text": "使排便順暢",
+      "label": "ok"
+    },
+    {
+      "text": "幫助消化",
+      "label": "ok"
+    },
+    {
+      "text": "促進新陳代謝",
+      "label": "ok"
+    },
+    {
+      "text": "營養補給，增強體力",
+      "label": "ok"
+    },
+    {
+      "text": "嚴選紐西蘭進口原料",
+      "label": "ok"
+    },
+    {
+      "text": "每盒30包，每包3公克",
+      "label": "ok"
+    },
+    {
+      "text": "口感酸甜，適合全家人",
+      "label": "ok"
+    },
+    {
+      "text": "全館滿千免運",
+      "label": "ok"
+    },
+    {
+      "text": "保濕滋潤，清爽不黏膩",
+      "label": "ok"
+    },
+    {
+      "text": "青春美麗由內而外",
+      "label": "ok"
+    },
+    {
+      "text": "本產品非藥品，請遵照建議食用量",
+      "label": "ok"
+    },
+    {
+      "text": "幫助入睡，養顏美容",
+      "label": "ok"
+    },
+    {
+      "text": "精華液擦了可以活化毛囊",
+      "label": "yellow",
+      "category": "cosmetic"
+    },
+    {
+      "text": "促進膠原蛋白增生",
+      "label": "yellow",
+      "category": "cosmetic"
+    },
+    {
+      "text": "重建角質層",
+      "label": "yellow",
+      "category": "cosmetic"
+    },
+    {
+      "text": "擦了就能除疤",
+      "label": "red",
+      "category": "cosmetic"
+    },
+    {
+      "text": "消炎抗菌",
+      "label": "red",
+      "category": "cosmetic"
+    },
+    {
+      "text": "預防落髮、生髮",
+      "label": "red",
+      "category": "cosmetic"
+    },
+    {
+      "text": "逆齡肌膚",
+      "label": "ok",
+      "category": "cosmetic"
+    },
+    {
+      "text": "保濕滋潤",
+      "label": "ok",
+      "category": "cosmetic"
+    },
+    {
+      "text": "促進肌膚新陳代謝",
+      "label": "ok",
+      "category": "cosmetic"
+    },
+    {
+      "text": "清潔肌膚、去除髒汙",
+      "label": "ok",
+      "category": "cosmetic"
+    },
+    {
+      "text": "逆齡抗老",
+      "label": "yellow",
+      "category": "food"
+    },
+    {
+      "text": "具抗氧化作用",
+      "label": "ok",
+      "category": "food"
+    },
+    {
+      "text": "有助於維持能量正常代謝",
+      "label": "ok",
+      "category": "food"
+    },
+    {
+      "text": "降血糖",
+      "label": "info",
+      "category": "health_food"
+    },
+    {
+      "text": "增強抵抗力",
+      "label": "info",
+      "category": "health_food"
+    },
+    {
+      "text": "吃了可以治療頭痛",
+      "label": "ok",
+      "category": "general"
+    },
+    {
+      "text": "保證有效，無效退費",
+      "label": "yellow",
+      "category": "general"
+    },
+    {
+      "text": "耐用好清洗，尺寸30公分",
+      "label": "ok",
+      "category": "general"
+    },
+    {
+      "text": "瘦身褲穿起來很舒服",
+      "label": "ok",
+      "category": "general"
+    },
+    {
+      "text": "醫師推薦",
+      "label": "yellow",
+      "category": "drug"
+    },
+    {
+      "text": "用於緩解頭痛與發燒",
+      "label": "ok",
+      "category": "drug"
+    },
+    {
+      "text": "名人愛用",
+      "label": "yellow",
+      "category": "medical_device"
+    }
+  ]
+}

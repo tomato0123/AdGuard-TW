@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纖暢酵素飲 30包入｜示範購物網</title>
+<meta property="og:title" content="纖暢酵素飲 30包入 排毒順暢 健康食品">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<header class="top"><a href="index.html">示範購物網</a><input placeholder="搜尋商品" aria-label="搜尋商品"></header>
+<main>
+  <div class="notice">⚠ 本頁為比賽展示用的虛構商品頁，商品、賣家與文案皆為虛構。</div>
+  <section class="product">
+    <img src="img/enzyme-main.png" alt="纖暢酵素飲商品圖">
+    <div>
+      <h1>纖暢酵素飲 30包入｜國家認證健康食品 7天排毒</h1>
+      <div class="price">$1,280</div>
+      <p>已售出 2,341｜★ 4.8</p>
+      <p>專為外食族設計的天然蔬果酵素，每天一包，幫助降血糖、燃脂速效，三週甩肉5公斤不是夢！</p>
+      <button class="btn-buy">加入購物車</button>
+      <div class="seller"><div class="avatar"></div><div><div class="shop-name">範例國際有限公司</div><small>回覆率 98%</small></div></div>
+    </div>
+  </section>
+  <section class="desc">
+    <h2>商品特色</h2>
+    <p>✔ 調整體質，使排便順暢，每天輕鬆好順暢。</p>
+    <p>✔ 增強抵抗力，換季不怕。</p>
+    <p>✔ 清宿便、排除毒素，讓身體回到最乾淨的狀態。</p>
+    <p>✔ 衛署食字第000123號，安心有保障。</p>
+    <p>✔ 嚴選台灣在地鳳梨、木瓜，口感酸甜，冷熱皆宜。</p>
+    <div id="lazy"><p style="color:#999">商品詳情載入中…</p></div>
+  </section>
+</main>
+<script>
+  // 模擬電商常見的「捲動後才載入」商品詳情
+  setTimeout(() => {
+    document.getElementById("lazy").innerHTML = `
+      <h2>顧客見證</h2>
+      <p>「喝了兩個月，醫生說我可以停藥了！」— 王小姐</p>
+      <p>「代謝變好，晚上也比較好睡，整個人精神很好。」— 陳先生</p>
+      <p>「朋友推薦我喝，真的幫助降血糖，健檢報告也變漂亮。」— 林太太</p>
+      <p>「本產品搭配日常飲食，促進新陳代謝。」</p>`;
+  }, 1500);
+</script>
+<script src="harness.js?v=13"></script>
+</body>
+</html>

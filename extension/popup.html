@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>廣告照妖鏡</title>
+<style>
+  :root { --fg:#202124; --muted:#5f6368; --line:#dadce0; --bg:#fff; --soft:#f8f9fa; --blue:#1a73e8; --off:#bdc1c6; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --muted:#9aa0a6; --line:#3c4043; --bg:#202124; --soft:#292a2d; --blue:#8ab4f8; --off:#5f6368; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 320px; padding: 14px 16px 12px; background: var(--bg); color: var(--fg);
+         font: 14px/1.6 "Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; }
+  h1 { font-size: 16px; margin: 0 0 10px; display:flex; align-items:center; gap:6px; }
+  .row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding: 9px 0; border-top: 1px solid var(--line); }
+  .row small { display:block; color: var(--muted); font-size: 12px; line-height: 1.4; margin-top: 1px; }
+  .row.disabled { opacity: .55; }
+  /* 開關：實際是 checkbox，鍵盤與讀報軟體都能操作 */
+  .switch { position: relative; width: 42px; height: 24px; flex: none; }
+  .switch input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; z-index:1; }
+  .switch .track { position:absolute; inset:0; border-radius: 999px; background: var(--off); transition: background .15s; }
+  .switch .track::after { content:""; position:absolute; top:3px; left:3px; width:18px; height:18px; border-radius:50%; background:#fff; transition: transform .15s; }
+  .switch input:checked + .track { background: var(--blue); }
+  .switch input:checked + .track::after { transform: translateX(18px); }
+  .switch input:focus-visible + .track { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .switch input:disabled { cursor: not-allowed; }
+  button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 8px; padding: 6px 12px; }
+  button.primary { background: var(--blue); border-color: var(--blue); color: #fff; width: 100%; padding: 8px 12px; }
+  @media (prefers-color-scheme: dark) { button.primary { color: #202124; } }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .status { font-size: 12px; color: var(--muted); margin-top: 8px; min-height: 1.4em; }
+  .foot { display:flex; justify-content: space-between; align-items:center; margin-top: 8px; font-size: 12px; color: var(--muted); }
+  .link { background:none; border:none; color: var(--blue); padding: 0; text-decoration: underline; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>🔍 廣告照妖鏡</h1>
+
+  <div class="row">
+    <div><label for="enabled"><b>啟用外掛</b></label>
+      <small>關閉後完全不分析、不顯示，也不會送出任何資料</small></div>
+    <span class="switch"><input id="enabled" type="checkbox" role="switch"><span class="track"></span></span>
+  </div>
+
+  <div class="row" id="aiRow">
+    <div><label for="aiEnabled"><b>使用 AI 判斷</b></label>
+      <small id="aiHint">關閉後只用規則比對，不會呼叫 AI，也不讀圖片文字</small></div>
+    <span class="switch"><input id="aiEnabled" type="checkbox" role="switch"><span class="track"></span></span>
+  </div>
+
+  <button id="check" class="primary">檢查這個頁面</button>
+  <div class="status" id="status" role="status" aria-live="polite"></div>
+  <div class="foot"><span id="backend">連線中…</span><button class="link" id="options">更多設定</button></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

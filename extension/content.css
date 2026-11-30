@@ -1,0 +1,30 @@
+/* 使用 CSS Custom Highlight API 標示原文，不改動網頁 DOM，避免破壞購物網站的 React/Vue 結構 */
+::highlight(cc-red) {
+  background-color: rgba(217, 48, 37, 0.22);
+  text-decoration: underline wavy #d93025;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+::highlight(cc-yellow) {
+  background-color: rgba(249, 171, 0, 0.28);
+  text-decoration: underline wavy #b06000;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+::highlight(cc-focus) {
+  background-color: rgba(26, 115, 232, 0.35);
+  color: inherit;
+}
+.cc-flag-image {
+  outline: 3px solid #d93025 !important;
+  outline-offset: -3px;
+}
+.cc-flag-image-yellow {
+  outline: 3px solid #f9ab00 !important;
+  outline-offset: -3px;
+}
+::highlight(cc-info) {
+  text-decoration: underline dotted #1a73e8;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}

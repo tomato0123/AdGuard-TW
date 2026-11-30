@@ -1,0 +1,21 @@
+# 環境變數與金鑰
+.env
+.env.*
+!.env.example
+
+# AI 討論與本地開發設定
+優化建議.md
+作品提案.pdf
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
